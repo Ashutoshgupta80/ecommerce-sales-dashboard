@@ -2,34 +2,52 @@
 
 ## 🚀 Project Overview
 
-This project presents an end-to-end data analysis workflow for an e-commerce business using SQL and Power BI.
+This project presents an **end-to-end data analysis pipeline** for an e-commerce business using SQL and Power BI.
 
-The objective is to analyze sales performance, customer behavior, product trends, and delivery efficiency to generate actionable business insights.
+The objective is to analyze:
+
+* Sales performance
+* Customer behavior
+* Product trends
+* Delivery efficiency
+
+👉 The goal is to generate **actionable business insights** for better decision-making.
+
+---
+
+## 🎯 Problem Statement
+
+E-commerce businesses generate large volumes of data, but extracting meaningful insights for decision-making can be challenging.
+
+This project solves this by:
+
+* Structuring raw data using SQL
+* Performing data cleaning and analysis
+* Building an interactive Power BI dashboard
 
 ---
 
 ## 🛠️ Tech Stack
 
-* SQL (MySQL & PostgreSQL)
-* Power BI
-* Excel
+* **SQL** (MySQL & PostgreSQL)
+* **Power BI**
+* **Excel / CSV Data**
 
 ---
 
 ## 📂 Project Structure
 
 ```
-Ecommerce-Sales-Dashboard/
+ecommerce-sales-dashboard/
 │
-├── dashboard/
-│   └── ecommerce-dashboard.pbix
-│
-├── dataset/
-│   ├── olist_customers_dataset.xlsx
-│   ├── olist_orders_dataset.xlsx
-│   ├── olist_order_items_dataset.xlsx
-│   ├── olist_products_dataset.xlsx
-│   └── ...
+├── data/
+│   ├── raw/
+│   │   ├── olist_customers_dataset.csv
+│   │   ├── olist_orders_dataset.csv
+│   │   ├── olist_order_items_dataset.csv
+│   │   ├── olist_products_dataset.csv
+│   │   └── ...
+│   └── processed/
 │
 ├── sql/
 │   ├── mysql/
@@ -49,10 +67,13 @@ Ecommerce-Sales-Dashboard/
 │       ├── 04_intermediate_analysis.sql
 │       └── 05_advanced_analysis.sql
 │
+├── dashboard/
+│   └── ecommerce-dashboard.pbix
+│
 ├── images/
 │   └── dashboard-preview.png
 │
-└── README.md
+├── README.md
 ```
 
 ---
@@ -72,18 +93,16 @@ Ecommerce-Sales-Dashboard/
 
 ## 🖼️ Dashboard Preview
 
-> Add your dashboard screenshot in the images folder
-
 ![Dashboard Preview](images/dashboard-preview.png)
 
 ---
 
 ## 🔍 Key Insights
 
-* Revenue shows steady growth over time
-* São Paulo is the highest revenue-generating city
-* Few product categories contribute the majority of sales
-* Late delivery rate remains below 10%
+* 📈 Revenue shows steady growth over time
+* 🏙️ São Paulo is the highest revenue-generating city
+* 🛍️ A few product categories contribute the majority of sales
+* 🚚 Late delivery rate remains below 10%
 
 ---
 
@@ -95,6 +114,18 @@ The project includes structured SQL scripts for:
 * Data validation and quality checks
 * Data cleaning and transformation
 * Exploratory and advanced analysis
+
+---
+
+## 📂 Dataset
+
+The dataset used is the **Brazilian E-Commerce Public Dataset (Olist)**, which contains detailed information about:
+
+* Customers
+* Orders
+* Products
+* Payments
+* Reviews
 
 ---
 
@@ -111,10 +142,13 @@ This dashboard helps:
 
 ## 🚀 Conclusion
 
-This project demonstrates a complete data analytics pipeline — from raw data processing using SQL to building an interactive dashboard in Power BI — enabling data-driven decision making.
+This project demonstrates a **complete data analytics pipeline** — from raw data processing using SQL to building an interactive dashboard in Power BI — enabling **data-driven decision making**.
 
 ---
 
 ## 👨‍💻 Author
 
-Ashutosh Gupta
+**Ashutosh Gupta**
+
+* 💼 LinkedIn: https://www.linkedin.com/in/ashutoshgupta80/
+* 💻 GitHub: https://github.com/Ashutoshgupta80
